@@ -38,14 +38,14 @@ end
 
 -- Remove old GUI
 for _, obj in ipairs(playerGui:GetChildren()) do
-	if obj.Name == "AtomikHub" then
+	if obj.Name == "Jarvis Hub" then
 		obj:Destroy()
 	end
 end
 
 -- GUI
 local gui = Instance.new("ScreenGui")
-gui.Name = "Farm"
+gui.Name = "Jarvis hub"
 gui.ResetOnSpawn = false
 gui.Parent = playerGui
 
@@ -63,7 +63,7 @@ Instance.new("UICorner", frame).CornerRadius = UDim.new(0, 10)
 local title = Instance.new("TextLabel")
 title.Size = UDim2.new(1, 0, 0, 35)
 title.BackgroundTransparency = 1
-title.Text = "Diamond Farm"
+title.Text = "Jarvis hub"
 title.TextColor3 = Color3.fromRGB(80, 160, 255)
 title.Font = Enum.Font.GothamBlack
 title.TextSize = 17
@@ -123,7 +123,7 @@ stopButton.Name = "StopEverything"
 stopButton.Size = UDim2.new(0.92, 0, 0, 32)
 stopButton.Position = UDim2.new(0.04, 0, 1, -40)
 stopButton.BackgroundColor3 = Color3.fromRGB(150, 30, 30)
-stopButton.Text = "STOP EVERYTHING"
+stopButton.Text = "Stop"
 stopButton.TextColor3 = Color3.new(1, 1, 1)
 stopButton.Font = Enum.Font.GothamBold
 stopButton.TextSize = 12
