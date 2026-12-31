@@ -1,4 +1,3 @@
-loadstring(game:HttpGet("https://raw.githubusercontent.com/Nono1983328/Scripts-from-nono/refs/heads/main/Local.lua"))()
 local Players = game:GetService("Players")
 local Workspace = game:GetService("Workspace")
 
